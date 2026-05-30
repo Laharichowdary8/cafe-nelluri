@@ -22,14 +22,55 @@
         <a href="contact.html">Contact</a>
     </nav>
 </header>
-
-<!-- HERO SECTION -->
 <section class="hero">
+
     <h2>Welcome to Café Nelluri ☕</h2>
-    <p>Organic coffee. Pure taste. Affordable for all.</p>
-    <button onclick="orderNow()">Order Now</button>
+
+    <p>
+        Organic Coffee • Directly from Farmers • Student Friendly Prices
+    </p>
+
+    <button onclick="showOrderForm()">
+        Order Now
+    </button>
+
 </section>
 
+<!-- HERO SECTION -->
+<section id="order-section" style="display:none;">
+    <h2>Place Your Order ☕</h2>
+
+    <form id="orderForm">
+
+        <label>Customer Name:</label><br>
+        <input type="text" id="customerName" required><br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel" id="mobileNumber" required><br><br>
+
+        <label>Menu Item:</label><br>
+        <select id="menuItem">
+
+            <option>Espresso</option>
+            <option>Latte</option>
+            <option>Cappuccino</option>
+            <option>Cold Coffee</option>
+            <option>Veg Sandwich</option>
+            <option>French Fries</option>
+            <option>Chocolate Cake</option>
+            <option>Student Combo</option>
+
+        </select><br><br>
+
+        <label>Quantity:</label><br>
+        <input type="number" id="quantity" min="1" value="1"><br><br>
+
+        <button type="button" onclick="submitOrder()">
+            Confirm Order
+        </button>
+
+    </form>
+</section>
 <!-- FAMILY SECTION -->
 <section class="family">
     <div class="family-container">

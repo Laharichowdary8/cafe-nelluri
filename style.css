@@ -167,3 +167,71 @@ section li {
 section li:hover {
     background: #d6c5ad;
 }
+#order-section {
+    background: #e8dccb;
+    padding: 30px;
+    margin: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+#order-section input,
+#order-section select {
+
+    width: 250px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #999;
+}
+
+#order-section button {
+
+    background: #6b4f3a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.hero {
+
+    height: 90vh;
+
+    background-image: url("images/coffee5.jpg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+
+    position: relative;
+}
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: rgba(0,0,0,0.45);
+}
+
+.hero h2,
+.hero p,
+.hero button {
+
+    position: relative;
+    z-index: 1;
+}
